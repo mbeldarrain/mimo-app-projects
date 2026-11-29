@@ -3,7 +3,7 @@ The projects in this repository belong to the following units:
 
 Unit 1_Intro to Python - bot.py
     
-Unit 2_Flow Control - rock_paper_scicssors.py
+Unit 2_Flow Control - rock_paper_scissors.py
     
 Unit 3_Lists - to_do_list.py
     
