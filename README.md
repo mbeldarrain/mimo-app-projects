@@ -1,4 +1,4 @@
-Each project inside the folder belongs to a learning unit of the Mimo App Career Path "Python Developer"
+Each project inside the folder belongs to a learning unit of the Mimo App Career Path "Python Developer".
 The projects in this repository belong to the following units:
 
 Unit 1_Intro to Python: bot.py
